@@ -17,7 +17,7 @@ Write-up: features, prioritization, success metrics (1 page)	IAM_Permissions_Exp
 Bonus: development action items	IAM_Permissions_Explorer_Submission.pdf, page 3
 Wireframes (3 screens, with annotations)	wireframes/ folder, and the Figma file below
 Editable Figma source	IAM_Permissions_Explorer.fig
-3-minute walkthrough video	[Add your Google Drive link here]
+3-minute walkthrough video : [https://drive.google.com/file/d/1I2DjGLoQWKAnv0gFfHa1YfFId27GbMqI/view?usp=sharing]
 
 Figma file:(https://www.figma.com/design/GNmyGzNW7me60mjn1ncAWU/IAM-Permissions-Explorer-%E2%80%93-PM-Trainee-Assignment?node-id=0-1&p=f&t=0T2quh1NwpbUAIGF-0
 )
